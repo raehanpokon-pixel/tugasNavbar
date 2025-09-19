@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+}
+
+.teks-biru {
+  color: blue;
+  font-size: 16px;
+}
+
+.teks-merah {
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
+.box {
+  width: 300px;              /* lebar content */
+  background-color: #fff;    /* warna isi */
+  padding: 20px;             /* ruang dalam antara isi & border */
+  margin: 30px auto;         /* jarak luar, auto = rata tengah */
+  border: 2px solid blue;    /* garis tepi */
+  border-radius: 10px;       /* sudut melengkung */
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* efek bayangan */
+}
+.list-style {
+  list-style-type: square;     /* bentuk bullet: square, circle, decimal, dsb */
+  background-color: #e6f7ff;   /* latar belakang list */
+  padding: 15px;               /* ruang dalam */
+  border: 1px solid #ccc;      /* garis tepi */
+  width: 250px;                /* lebar kotak list */
+}
+/* Styling link dengan class */
+.link-ku {
+  color: blue;              /* warna teks */
+  text-decoration: none;    /* hilangkan garis bawah */
+  font-weight: bold;        /* buat tebal */
+}
+
+/* Efek saat mouse hover */
+.link-ku:hover {
+  color: red;               /* berubah merah saat diarahkan */
+  text-decoration: underline; /* garis bawah saat hover */
+}
+
+/* Link yang sudah dikunjungi */
+.link-ku:visited {
+  color: purple;
+}
+
+/* Saat link ditekan (aktif) */
+.link-ku:active {
+  color: green;
+}
+.tabel-ku {
+  width: 80%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabel-ku th, .tabel-ku td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.tabel-ku th {
+  background: linear-gradient(to right, #4CAF50, #45a049);
+  color: white;
+  font-weight: bold;
+}
+
+.tabel-ku tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.tabel-ku tr:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+
+.tabel-ku td {
+  transition: background 0.3s;
+}
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Margin */
+.box-margin {
+  width: 200px;
+  height: 100px;
+  background-color: #f8c291;
+  margin: 30px;      /* jarak dari elemen lain */
+  text-align: center;
+  line-height: 100px;
+}
+
+/* Padding */
+.box-padding {
+  width: 200px;
+  height: 100px;
+  background-color: #82ccdd;
+  padding: 30px;     /* jarak antara content dan border */
+  border: 2px solid #2980b9;
+  text-align: center;
+}
+
+/* Border */
+.box-border {
+  width: 200px;
+  height: 100px;
+  background-color: #e77f67;
+  border: 5px dashed #c0392b; /* garis tepi */
+  text-align: center;
+  line-height: 100px;
+}
+
+/* Outline */
+.box-outline {
+  width: 200px;
+  height: 100px;
+  background-color: #f6e58d;
+  border: 2px solid #f9ca24;
+  outline: 4px solid #6ab04c; /* garis luar di luar border */
+  outline-offset: 5px;         /* jarak outline dari border */
+  text-align: center;
+  line-height: 100px;
+}
+

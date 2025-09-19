@@ -1,0 +1,176 @@
+/* Styling navbar */
+.navbar .nav-link {
+  color: white; /* teks putih */
+}
+
+.home-info h2 span{
+    position: relative;
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: .7px #7cf03d;
+    animation: display-text 16s linear infinite;
+    animation-delay: calc(-4s * var(--i));
+}
+
+@keyframes display-text{
+    25%,
+    100%{
+        display: none;
+    }
+}
+
+.home-info h2 span::before{
+    content: attr(data-text);
+    position: absolute;
+    width: 0%;
+    border-right: 2px solid #7cf03d;
+    color: #7cf03d;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: fill-text 4s linear infinite;
+
+}
+
+.navbar .nav-link:hover {
+  color: yellow; /* hover jadi kuning */
+}
+
+.navbar .navbar-brand {
+  color: white; /* brand putih */
+  font-weight: bold;
+}
+.navbar-dark .navbar-nav .nav-link {
+  font-size: 18px;  /* contoh lebih besar */
+  font-weight: 500; /* sedikit tebal biar elegan */
+}
+
+.welcome-text {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  
+  /* gradient warna */
+  background: linear-gradient(to right, #f9d423, #ff4e50);
+  
+  /* trik penting */
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  /* animasi berjalan */
+  background-size: 200% 100%;
+  animation: pelangi 6s linear infinite;
+}
+
+@keyframes pelangi {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+header {
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #1e3c72;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Section utama */
+.section-box {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Judul dengan gradasi elegan */
+.welcome-text {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+
+background: linear-gradient(to right, #f9d423, #ff4e50);
+background: linear-gradient(to right, #f9d423, #ff4e50);
+background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+-webkit-text-fill-color: transparent;
+
+background-size: 200% 100%;
+animation: pelangi 6s linear infinite;
+
+  -webkit-text-fill-color: transparent;
+
+  background-size: 200% 100%;
+  animation: pelangi 6s linear infinite;
+}
+
+/* Animasi gradasi berjalan */
+@keyframes pelangi {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Teks deskripsi */
+.desc-text {
+  font-size: 18px;
+  color: #f0f0f0;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Tombol elegan */
+.btn {
+  background-color: #0077b6;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #023e8a;
+  transform: scale(1.05);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(-45deg, #1e3c72, #2a5298, #0f2027, #203a43);
+  background-size: 400% 400%;
+  animation: bgMove 15s ease infinite;
+  font-family: Arial, sans-serif;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
